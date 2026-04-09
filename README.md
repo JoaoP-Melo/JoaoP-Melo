@@ -8,7 +8,7 @@ Estudante do curso de Ciência da Computação em busca da primeira vaga na áre
   <a href="https://github.com/JoaoP-Melo">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="www.linkedin.com/in/joão-pedro-208a62300">
+  <a href="https://www.linkedin.com/in/jo%C3%A3o-pedro-208a62300/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
@@ -50,8 +50,3 @@ Estudante do curso de Ciência da Computação em busca da primeira vaga na áre
         src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg"   
     /> 
 </p>
-
-<br/>
-<br/>
-
----
