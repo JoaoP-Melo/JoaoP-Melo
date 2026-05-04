@@ -2,9 +2,7 @@
 
 **`Estudante do curso de Ciência da Computação`** 
 
-Estudante do curso de Ciência da Computação em busca da primeira vaga na área de tecnologia. Tenho experiências acadêmicas e práticas com a linguagem Python e suas bibliotecas para manipulação de dados. Atualmente, desenvolvo projetos pessoais com foco em melhorar minhas habilidades e aprender sobre novas tecnologias. Tenho total disposição e comprometimento para aprender habilidades diferentes em uma possível vaga na área
-
-<p align="left">
+Estudante de Ciência da Computação com foco em desenvolvimento back-end e interesse em Data Science. Tenho experiência prática com Python, desenvolvimento de APIs REST com FastAPI, integração com bancos de dados SQL e uso de Git para versionamento. Atualmente estou desenvolvendo projetos pessoais visando evoluir minhas habilidades e aprender novas tecnologias.  
   <a href="https://github.com/JoaoP-Melo">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
   </a>
@@ -35,11 +33,11 @@ Estudante do curso de Ciência da Computação em busca da primeira vaga na áre
     /> 
     <img 
         align="left" 
-        alt="MySQL" 
-        title="MySQL"
+        alt="FasAPI" 
+        title="FasAPI"
         width="30px" 
         style="padding-right: 10px;" 
-        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
+        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg"
     /> 
     <img 
         align="left" 
@@ -48,5 +46,13 @@ Estudante do curso de Ciência da Computação em busca da primeira vaga na áre
         width="30px" 
         style="padding-right: 10px;" 
         src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg"   
-    /> 
+    />
+    <img 
+        align="left" 
+        alt="SQLite" 
+        title="SQLite"
+        width="30px" 
+        style="padding-right: 10px;" 
+        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg"   
+    />
 </p>
