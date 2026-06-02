@@ -41,6 +41,14 @@ Estudante de Ciência da Computação com foco em desenvolvimento back-end e int
     /> 
     <img 
         align="left" 
+        alt="Pytest" 
+        title="Pytest"
+        width="30px" 
+        style="padding-right: 10px;" 
+        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-plain.svg"   
+    />
+    <img 
+        align="left" 
         alt="Pandas" 
         title="Pandas"
         width="30px" 
@@ -54,5 +62,21 @@ Estudante de Ciência da Computação com foco em desenvolvimento back-end e int
         width="30px" 
         style="padding-right: 10px;" 
         src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg"   
+    />
+    <img 
+        align="left" 
+        alt="Postgresql" 
+        title="Postgresql"
+        width="30px" 
+        style="padding-right: 10px;" 
+        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"   
+    />
+    <img 
+        align="left" 
+        alt="Docker" 
+        title="Docker"
+        width="30px" 
+        style="padding-right: 10px;" 
+        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-plain.svg"   
     />
 </p>
