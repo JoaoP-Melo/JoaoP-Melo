@@ -2,7 +2,7 @@
 
 **`Estudante do curso de Ciência da Computação`** 
 
-Estudante de Ciência da Computação com foco em desenvolvimento back-end e interesse em Data Science. Tenho experiência prática com Python, desenvolvimento de APIs com FastAPI e Django, integração com bancos de dados SQL e uso de Git para versionamento. Atualmente estou desenvolvendo projetos pessoais visando evoluir minhas habilidades e aprender novas tecnologias.  
+Estudante de Ciência da Computação com sólida base em desenvolvimento Back-end (Python, FastAPI, Django) e interesse na área de Data Science. Para construir soluções completas e escaláveis, também atuo no Front-end com React e utilizo Docker para conteinerização e padronização dos ambientes de desenvolvimento e implantação. Possuo experiência com bancos de dados SQL e controle de versão com Git. No momento, aplico essas tecnologias em projetos pessoais para evoluir continuamente minha arquitetura de software e stack tecnológica.  
   <a href="https://github.com/JoaoP-Melo">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
   </a>
@@ -95,5 +95,21 @@ Estudante de Ciência da Computação com foco em desenvolvimento back-end e int
         style="padding-right: 10px;" 
         src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
     />
+    <img 
+        align="left" 
+        alt="Javascript" 
+        title="Javascript"
+        width="30px" 
+        style="padding-right: 10px;" 
+        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-plain.svg"
+    />
+    <img 
+          align="left" 
+          alt="React" 
+          title="React"
+          width="30px" 
+          style="padding-right: 10px;" 
+          src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
+      />
 </p>
           
